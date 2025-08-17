@@ -1,0 +1,12 @@
+specVersion: "v1"
+serviceId: "badmoshbalaksstore"
+location: "us-central1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "fdcdb"
+      cloudSql:
+        instanceId: "badmoshbalaksstore-fdc"
+      # schemaValidation: "COMPATIBLE"
+connectorDirs: ["./connector"]
